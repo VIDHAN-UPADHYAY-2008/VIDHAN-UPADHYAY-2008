@@ -1,80 +1,132 @@
-```text
-╔══════════════════════════════════════════════════════════════════════════╗
-║  [SYSTEM_STATUS: ONLINE] // OPERATOR: VIDHAN UPADHYAY                    ║
-║  ROLE: 1ST SEM AI & ML ARCHITECT  |  MISSION: FUTURE TECH STARTUP FOUNDER ║
-╚══════════════════════════════════════════════════════════════════════════╝
-```
+<!-- TOP ANIMATED CYBERPUNK HUD (LOADS FROM YOUR REPO) -->
+<div align="center">
+  <img src="./profile-hud.svg" width="100%" alt="Vidhan Upadhyay Animated HUD" />
+</div>
 
-### 💠 `01 // SYSTEM_IDENTITY`
+<br/>
+
+### 💠 `01 // OPERATOR_DOSSIER & SYSTEM_SPECS`
 
 ```yaml
-OPERATOR_NAME   : "Vidhan Upadhyay"
-HANDLE          : "@VIDHAN-UPADHYAY-2008 (JACKED_CODER-060408)"
-ORIGIN_DATE     : "April 6, 2008"
-CURRENT_SECTOR  : "1st Semester — CodingGita | Swarnim Startup & Innovation University"
-PRIMARY_FOCUS   : ["Artificial Intelligence", "Machine Learning", "Product Engineering"]
-LONG_TERM_GOAL  : "Architect scalable AI products & launch a disruptive tech startup."
+IDENTITY:
+  Full_Name        : "Vidhan Upadhyay"
+  Alias_Handle     : "JACKED_CODER-060408"
+  Date_Of_Birth    : "April 6, 2008"
+  Location         : "Gujarat, India"
+
+ACADEMIC_MATRIX:
+  Current_Stage    : "1st Semester Undergraduate"
+  Institution      : "CodingGita | Swarnim Startup and Innovation University"
+  Core_Discipline  : "Artificial Intelligence & Machine Learning (AI/ML)"
+
+MISSION_PARAMETERS:
+  Primary_Directive: "Master Full-Stack Engineering, UI/UX Design, & Applied Mathematics"
+  Ultimate_Vision  : "Build scalable AI-driven products & launch a high-impact tech startup"
+  Mindset          : "First-principles thinking • Rapid prototyping • Continuous execution"
 ```
 
-> *"Bridging the gap between pure **Mathematics**, **Machine Intelligence**, and **Futuristic User Interfaces** to engineer tomorrow's startups."*
+> *"I don't just write code—I combine **Applied Mathematics**, **Machine Learning**, and **Figma Product Design** to engineer future-ready startups from zero to one."*
 
 ---
 
-### ⚡ `02 // TECH_MATRIX & ARSENAL`
+### ⚡ `02 // FULL_ARSENAL & ARCHITECTURE_STACK`
 
-| 🌐 **FRONTEND & UI ARCHITECTURE** | 🧠 **AI, DATA & COMPUTATION** | ⚙️ **SYSTEMS & WORKFLOW** |
-| :--- | :--- | :--- |
-| 🔸 **HTML5** — Semantic Structure | 🔹 **Python** — Core Logic & Scripting | ▪️ **Git** — Version Control |
-| 🔸 **CSS3** — Modern Layouts & Styling | 🔹 **Artificial Intelligence** — Foundations | ▪️ **GitHub** — Cloud Repositories |
-| 🔸 **JavaScript** — Interactive Web Apps | 🔹 **Machine Learning** — Predictive Models | ▪️ **VS Code** — Primary IDE |
-| 🔸 **Figma** — UI/UX Prototyping | 🔹 **Applied Maths** — Calculus & Linear Algebra | ▪️ **CLI / Terminal** — System Ops |
+<table>
+  <tr>
+    <th width="33%">🌐 WEB & UI/UX ENGINEERING</th>
+    <th width="33%">🧠 AI, DATA & MATHEMATICS</th>
+    <th width="33%">⚙️ DEVOPS & WORKFLOW</th>
+  </tr>
+  <tr>
+    <td valign="top">
+      <ul>
+        <li><b>HTML5:</b> Semantic architecture & accessibility</li>
+        <li><b>CSS3:</b> Responsive grids, animations & modern UI</li>
+        <li><b>JavaScript (ES6+):</b> Dynamic DOM & interactive logic</li>
+        <li><b>Figma (<code>@JACKED_CODER</code>):</b> Wireframing, design systems & high-fidelity prototyping</li>
+      </ul>
+    </td>
+    <td valign="top">
+      <ul>
+        <li><b>Python:</b> Algorithmic problem solving, scripting & data pipelines</li>
+        <li><b>Artificial Intelligence:</b> Neural architectures & intelligent agents</li>
+        <li><b>Machine Learning:</b> Supervised/unsupervised models & predictive analytics</li>
+        <li><b>Applied Mathematics:</b> Linear Algebra, Calculus, Probability & Statistics</li>
+      </ul>
+    </td>
+    <td valign="top">
+      <ul>
+        <li><b>Git:</b> Branching, merging & version control</li>
+        <li><b>GitHub:</b> Open-source collaboration & repository management</li>
+        <li><b>VS Code:</b> Customized developer environment</li>
+        <li><b>CLI / Terminal:</b> Command-line automation & workflows</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 🛸 `03 // EXECUTION_PROTOCOL (INTERACTIVE ROADMAP)`
+### 🛸 `03 // STARTUP_&_ENGINEERING_EXECUTION_PROTOCOL`
 
 ```mermaid
-graph LR
-    A[Phase 01: Foundations] -->|HTML, CSS, JS, Git| B[Phase 02: Design & Logic]
-    B -->|Figma & Python| C[Phase 03: Math & AI Core]
-    C -->|Linear Algebra, Calc, ML| D[Phase 04: Startup Launch 🚀]
-    style A fill:#0F172A,stroke:#00F5D4,stroke-width:2px,color:#fff
-    style B fill:#0F172A,stroke:#3B82F6,stroke-width:2px,color:#fff
-    style C fill:#0F172A,stroke:#8B5CF6,stroke-width:2px,color:#fff
-    style D fill:#00F5D4,stroke:#0F172A,stroke-width:2px,color:#0F172A
+graph TD
+    A[PHASE 01: Core Foundations] -->|HTML5, CSS3, JS, Git/GitHub| B[PHASE 02: Design & Logic]
+    B -->|Figma UI/UX + Python Programming| C[PHASE 03: Mathematical & AI Core]
+    C -->|Linear Algebra, Calculus, Stats & ML Models| D[PHASE 04: MVP Engineering]
+    D -->|Full-Stack AI App + User Validation| E[PHASE 05: STARTUP LAUNCH 🚀]
+
+    style A fill:#0f172a,stroke:#00f5d4,stroke-width:2px,color:#fff
+    style B fill:#0f172a,stroke:#3b82f6,stroke-width:2px,color:#fff
+    style C fill:#0f172a,stroke:#8b5cf6,stroke-width:2px,color:#fff
+    style D fill:#0f172a,stroke:#ec4899,stroke-width:2px,color:#fff
+    style E fill:#00f5d4,stroke:#0f172a,stroke-width:3px,color:#0f172a
 ```
 
 ```diff
-+ [COMPLETED] Initialize B.Tech / CS journey @ CodingGita & Swarnim Startup and Innovation University
-+ [COMPLETED] Establish Git/GitHub version control & HTML/CSS structural web core
-! [IN_PROGRESS] Master JavaScript interactivity, Python automation, & Figma UI/UX prototyping
-# [QUEUED] Decode Linear Algebra, Calculus & Probability for deep Neural Networks
-@@ [TARGET_OBJECTIVE] Architect an MVP & launch a scalable AI Startup @@
++ [STATUS: COMPLETED] Enrolled in 1st Semester @ CodingGita & Swarnim Startup and Innovation University
++ [STATUS: COMPLETED] Initialized GitHub Ecosystem (60+ repositories) & Core Web Stack (HTML/CSS)
+! [STATUS: ACTIVE]    Building interactive JavaScript projects, Python scripts & Figma UI prototypes
+! [STATUS: ACTIVE]    Deep-diving into Engineering Mathematics for Machine Learning algorithms
+# [STATUS: QUEUED]    Developing end-to-end AI/ML applications & participating in hackathons
+@@ [OBJECTIVE: 2026+] Ideate, build an MVP, and scale my own technology startup @@
 ```
 
 ---
 
-### 📊 `04 // CORE_COMPETENCY_TELEMETRY`
+### 📂 `04 // FEATURED_REPOSITORY_NODES`
 
-```text
-PYTHON & LOGIC       [████████████░░░░░░░░]  60% // ACTIVE_LEARNING
-HTML / CSS / JS      [██████████████░░░░░░]  70% // WEB_CORE
-FIGMA UI/UX DESIGN   [███████████░░░░░░░░░]  55% // PROTOTYPING
-APPLIED MATHEMATICS  [█████████████░░░░░░░]  65% // AI_FOUNDATION
-AI & MACHINE LEARNING[███████░░░░░░░░░░░░░]  35% // INITIALIZING
-STARTUP ARCHITECTURE [████████████████████] 100% // VISION_LOCKED
-```
+| Repository | Focus Area | Status |
+| :--- | :--- | :--- |
+| **[`repo-rate`](https://github.com)** | Web / Logic Implementation | 🟢 Active |
+| **[`git-practice-by-sir-vidhan`](https://github.com)** | Version Control & Git Workflows | 🟢 Completed |
+| **[`project-1`](https://github.com)** | Core Development Sandbox | 🟡 Iterating |
 
 ---
 
-### 🔗 `05 // ESTABLISH_CONNECTION`
+### 🔗 `05 // NEURAL_NETWORK_&_SOCIAL_CHANNELS`
 
-* 🖥️ **GitHub Terminal:** [github.com/VIDHAN-UPADHYAY-2008](https://github.com)
-* 📧 **Direct Transmission:** [selfconfidence566@gmail.com](mailto:selfconfidence566@gmail.com)
-* 🏫 **Base Sector:** CodingGita | Swarnim Startup & Innovation University
+| Platform | Handle / ID | Direct Access Link |
+| :--- | :--- | :--- |
+| 🐙 **GitHub** | `JACKED_CODER-060408` | [github.com/VIDHAN-UPADHYAY-2008](https://github.com) |
+| 🎨 **Figma** | `JACKED_CODER` | [://figma.com](https://www.://figma.com) |
+| 📸 **Instagram** | `jacked_coder_2008` | [://instagram.com](https://www.://instagram.com) |
+| 📧 **Direct Email** | `selfconfidence566@gmail.com` | [Send Transmission](mailto:selfconfidence566@gmail.com) |
+
+---
+
+<details>
+<summary><b>⚡ CLICK TO EXPAND: MY STARTUP & INNOVATION PHILOSOPHY</b></summary>
+<br/>
+
+1. **Design First (`Figma`):** Great technology fails without intuitive human-centered design.
+2. **Math-Backed AI (`Python` + `Maths`):** True innovation comes from understanding the algorithms under the hood, not just calling APIs.
+3. **Ship Fast (`Web` + `GitHub`):** Build MVPs rapidly, gather real user feedback, and iterate relentlessly.
+
+</details>
 
 ---
 
 <div align="center">
-  <code>[ END_OF_TRANSMISSION // BUILDING THE FUTURE ONE COMMIT AT A TIME ]</code>
+  <code>[ SYSTEM_LOG: "THE BEST WAY TO PREDICT THE FUTURE IS TO ENGINEER IT." — VIDHAN UPADHYAY ]</code>
 </div>
