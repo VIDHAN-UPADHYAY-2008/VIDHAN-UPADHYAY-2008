@@ -1,7 +1,14 @@
-<!-- TOP ANIMATED CYBERPUNK HUD (LOADS FROM YOUR REPO) -->
+<!-- TOP ANIMATED CYBERPUNK HUD -->
 <div align="center">
-  <img src="./profile-hud.svg" width="100%" alt="Vidhan Upadhyay Animated HUD" />
+  <img src="https://demolab.com" alt="Vidhan Upadhyay Animated HUD" />
 </div>
+
+<p align="center">
+  <img src="https://komarev.com" alt="Profile Views" />
+  <a href="https://github.com">
+    <img src="https://shields.io" alt="Followers" />
+  </a>
+</p>
 
 <br/>
 
@@ -67,7 +74,16 @@ MISSION_PARAMETERS:
 
 ---
 
-### 🛸 `03 // STARTUP_&_ENGINEERING_EXECUTION_PROTOCOL`
+### 📊 `03 // LIVE_SYSTEM_TELEMETRY`
+
+<div align="center">
+  <img height="165" src="https://vercel.app" alt="GitHub Stats" />
+  <img height="165" src="https://vercel.app" alt="Top Languages" />
+</div>
+
+---
+
+### 🛸 `04 // STARTUP_&_ENGINEERING_EXECUTION_PROTOCOL`
 
 ```mermaid
 graph TD
@@ -94,7 +110,7 @@ graph TD
 
 ---
 
-### 📂 `04 // FEATURED_REPOSITORY_NODES`
+### 📂 `05 // FEATURED_REPOSITORY_NODES`
 
 | Repository | Focus Area | Status |
 | :--- | :--- | :--- |
@@ -104,7 +120,7 @@ graph TD
 
 ---
 
-### 🔗 `05 // NEURAL_NETWORK_&_SOCIAL_CHANNELS`
+### 🔗 `06 // NEURAL_NETWORK_&_SOCIAL_CHANNELS`
 
 | Platform | Handle / ID | Direct Access Link |
 | :--- | :--- | :--- |
@@ -124,9 +140,3 @@ graph TD
 3. **Ship Fast (`Web` + `GitHub`):** Build MVPs rapidly, gather real user feedback, and iterate relentlessly.
 
 </details>
-
----
-
-<div align="center">
-  <code>[ SYSTEM_LOG: "THE BEST WAY TO PREDICT THE FUTURE IS TO ENGINEER IT." — VIDHAN UPADHYAY ]</code>
-</div>
