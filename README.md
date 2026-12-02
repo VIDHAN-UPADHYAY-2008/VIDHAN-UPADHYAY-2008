@@ -1,31 +1,15 @@
-<!-- FUTURISTIC HEADER WAVE -->
-<div align="center">
-  <img width="100%" src="https://vercel.app" />
-</div>
-
-<!-- TERMINAL TYPING HUD -->
-<div align="center">
-  <img src="https://demolab.com" alt="Futuristic Typing HUD" />
-</div>
-
-<br/>
-
-<!-- CYBER BADGES -->
-<div align="center">
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <a href="https://github.com">
-    <img src="https://komarev.com" alt="Profile Views" />
-  </a>
-</div>
-
----
+```text
+╔══════════════════════════════════════════════════════════════════════════╗
+║  [SYSTEM_STATUS: ONLINE] // OPERATOR: VIDHAN UPADHYAY                    ║
+║  ROLE: 1ST SEM AI & ML ARCHITECT  |  MISSION: FUTURE TECH STARTUP FOUNDER ║
+╚══════════════════════════════════════════════════════════════════════════╝
+```
 
 ### 💠 `01 // SYSTEM_IDENTITY`
 
 ```yaml
 OPERATOR_NAME   : "Vidhan Upadhyay"
+HANDLE          : "@VIDHAN-UPADHYAY-2008 (JACKED_CODER-060408)"
 ORIGIN_DATE     : "April 6, 2008"
 CURRENT_SECTOR  : "1st Semester — CodingGita | Swarnim Startup & Innovation University"
 PRIMARY_FOCUS   : ["Artificial Intelligence", "Machine Learning", "Product Engineering"]
@@ -38,20 +22,16 @@ LONG_TERM_GOAL  : "Architect scalable AI products & launch a disruptive tech sta
 
 ### ⚡ `02 // TECH_MATRIX & ARSENAL`
 
-<div align="center">
-
-| 🌐 **FRONTEND & UI ARCHITECTURE** | 🧠 **AI, DATA & COMPUTATION** | ⚙️ **SYSTEMS & VERSION CONTROL** |
-| :---: | :---: | :---: |
-| ![HTML5](https://shields.io) | ![Python](https://shields.io) | ![Git](https://shields.io) |
-| ![CSS3](https://shields.io) | ![AI](https://shields.io) | ![GitHub](https://shields.io) |
-| ![JavaScript](https://shields.io) | ![Machine Learning](https://shields.io) | ![VS Code](https://shields.io) |
-| ![Figma](https://shields.io) | ![Mathematics](https://shields.io) | ![Terminal](https://shields.io) |
-
-</div>
+| 🌐 **FRONTEND & UI ARCHITECTURE** | 🧠 **AI, DATA & COMPUTATION** | ⚙️ **SYSTEMS & WORKFLOW** |
+| :--- | :--- | :--- |
+| 🔸 **HTML5** — Semantic Structure | 🔹 **Python** — Core Logic & Scripting | ▪️ **Git** — Version Control |
+| 🔸 **CSS3** — Modern Layouts & Styling | 🔹 **Artificial Intelligence** — Foundations | ▪️ **GitHub** — Cloud Repositories |
+| 🔸 **JavaScript** — Interactive Web Apps | 🔹 **Machine Learning** — Predictive Models | ▪️ **VS Code** — Primary IDE |
+| 🔸 **Figma** — UI/UX Prototyping | 🔹 **Applied Maths** — Calculus & Linear Algebra | ▪️ **CLI / Terminal** — System Ops |
 
 ---
 
-### 🛸 `03 // EXECUTION_PROTOCOL (ROADMAP)`
+### 🛸 `03 // EXECUTION_PROTOCOL (INTERACTIVE ROADMAP)`
 
 ```mermaid
 graph LR
@@ -64,47 +44,37 @@ graph LR
     style D fill:#00F5D4,stroke:#0F172A,stroke-width:2px,color:#0F172A
 ```
 
-- 🟢 **`[COMPLETED]`** Initialize B.Tech / CS journey @ **CodingGita & Swarnim Startup and Innovation University**
-- 🟢 **`[COMPLETED]`** Establish **Git/GitHub** version control & **HTML/CSS** structural web core
-- 🟡 **`[IN_PROGRESS]`** Master **JavaScript** interactivity, **Python** automation, & **Figma** UI/UX prototyping
-- 🔵 **`[QUEUED]`** Decode **Linear Algebra, Calculus & Probability** for deep Neural Networks
-- 🚀 **`[TARGET_OBJECTIVE]`** Architect an MVP & launch a scalable **AI Startup**
+```diff
++ [COMPLETED] Initialize B.Tech / CS journey @ CodingGita & Swarnim Startup and Innovation University
++ [COMPLETED] Establish Git/GitHub version control & HTML/CSS structural web core
+! [IN_PROGRESS] Master JavaScript interactivity, Python automation, & Figma UI/UX prototyping
+# [QUEUED] Decode Linear Algebra, Calculus & Probability for deep Neural Networks
+@@ [TARGET_OBJECTIVE] Architect an MVP & launch a scalable AI Startup @@
+```
 
 ---
 
-### 📡 `04 // LIVE_TELEMETRY & ANALYTICS`
+### 📊 `04 // CORE_COMPETENCY_TELEMETRY`
 
-<div align="center">
-  <img height="185em" src="https://vercel.app" />
-  <img height="185em" src="https://vercel.app" />
-</div>
-
-<div align="center">
-  <img src="https://herokuapp.com" />
-</div>
-
-<!-- FUTURISTIC CONTRIBUTION GRAPH -->
-<div align="center">
-  <img src="https://vercel.app" width="95%" />
-</div>
+```text
+PYTHON & LOGIC       [████████████░░░░░░░░]  60% // ACTIVE_LEARNING
+HTML / CSS / JS      [██████████████░░░░░░]  70% // WEB_CORE
+FIGMA UI/UX DESIGN   [███████████░░░░░░░░░]  55% // PROTOTYPING
+APPLIED MATHEMATICS  [█████████████░░░░░░░]  65% // AI_FOUNDATION
+AI & MACHINE LEARNING[███████░░░░░░░░░░░░░]  35% // INITIALIZING
+STARTUP ARCHITECTURE [████████████████████] 100% // VISION_LOCKED
+```
 
 ---
 
 ### 🔗 `05 // ESTABLISH_CONNECTION`
 
-<div align="center">
-  <a href="https://github.com" target="_blank">
-    <img src="https://shields.io" />
-  </a>
-  <a href="https://linkedin.com" target="_blank">
-    <img src="https://shields.io" />
-  </a>
-  <a href="mailto:your.email@example.com">
-    <img src="https://shields.io" />
-  </a>
-</div>
+* 🖥️ **GitHub Terminal:** [github.com/VIDHAN-UPADHYAY-2008](https://github.com)
+* 📧 **Direct Transmission:** [selfconfidence566@gmail.com](mailto:selfconfidence566@gmail.com)
+* 🏫 **Base Sector:** CodingGita | Swarnim Startup & Innovation University
 
-<!-- FUTURISTIC FOOTER WAVE -->
+---
+
 <div align="center">
-  <img width="100%" src="https://vercel.app" />
+  <code>[ END_OF_TRANSMISSION // BUILDING THE FUTURE ONE COMMIT AT A TIME ]</code>
 </div>
